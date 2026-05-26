@@ -4,3 +4,5 @@ Third line
 Fourth line
 Feature branch line
 Added from GitHub
+Temporary stash line
+Pull request demo
